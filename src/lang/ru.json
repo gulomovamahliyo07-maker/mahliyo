@@ -1,0 +1,32 @@
+{
+    "header": {
+      "logo1": "<by/>",
+      "logo2": "Mahliyo",
+      "home": "Главная",
+      "projects": "Проекты",
+      "contact": "Контакты"
+    },
+  
+    "about": {
+      "smallTitle": "Обо Мне",
+      "title": "Creative Frontend Developer",
+      "description1": "Я frontend-разработчик, который уделяет внимание современному UI/UX и чистому коду. Моя цель — создавать удобные и эстетичные цифровые продукты для пользователей.",
+      "description2": "С помощью React, Tailwind CSS и Laravel я разрабатываю быстрые, адаптивные и профессиональные веб-приложения, постоянно изучая новые технологии.",
+  
+      "skills": {
+        "react": "React JS",
+        "laravel": "Laravel",
+        "tailwind": "Tailwind CSS",
+        "javascript": "JavaScript"
+      }
+    },
+  
+    "hero": {
+      "smallTitle": "Привет, я",
+      "name": "Mahliyo",
+      "job": "Frontend Разработчик",
+      "description": "Создаю современные, быстрые и адаптивные веб-приложения с помощью React и Tailwind CSS.",
+      "projectsButton": "Смотреть Проекты",
+      "contactButton": "Связаться"
+    }
+  }

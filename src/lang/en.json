@@ -1,0 +1,32 @@
+{
+    "header": {
+      "logo1": "<by/>",
+      "logo2": "Mahliyo",
+      "home": "Home",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+  
+    "about": {
+      "smallTitle": "About Me",
+      "title": "Creative Frontend Developer",
+      "description1": "I am a frontend developer focused on modern UI/UX design and clean code. My goal is to create smooth and visually appealing digital experiences for users.",
+      "description2": "Using React, Tailwind CSS, and Laravel, I build fast, responsive, and professional web applications while constantly improving my skills and learning new technologies.",
+  
+      "skills": {
+        "react": "React JS",
+        "laravel": "Laravel",
+        "tailwind": "Tailwind CSS",
+        "javascript": "JavaScript"
+      }
+    },
+  
+    "hero": {
+      "smallTitle": "Hello, I'm",
+      "name": "Mahliyo",
+      "job": "Frontend Developer",
+      "description": "I create modern, fast, and responsive web applications using React and Tailwind CSS.",
+      "projectsButton": "View Projects",
+      "contactButton": "Contact Me"
+    }
+  }

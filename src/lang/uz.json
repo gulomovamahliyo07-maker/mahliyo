@@ -1,0 +1,73 @@
+{
+    "header": {
+        "logo1": "<by/>",
+        "logo2": "Mahliyo",
+        "home": "Bosh sahifa",
+        "projects": "Loyihalar",
+        "contact": "Bog'lanish"
+    },
+    "about": {
+        "smallTitle": "Men Haqimda",
+        "title": "Creative Frontend Developer",
+        "description1": "Men zamonaviy UI/UX va clean code’ga e’tibor beradigan frontend dasturchiman. Har bir loyiha orqali foydalanuvchilarga qulay va estetik digital tajriba yaratishni maqsad qilaman.",
+        "description2": "React, Tailwind CSS va Laravel yordamida tezkor, responsive va professional web ilovalar ishlab chiqaman. Doim yangi texnologiyalarni o‘rganib, o‘zimni rivojlantirib boraman.",
+        "skills": {
+            "react": "React JS",
+            "laravel": "Laravel",
+            "tailwind": "Tailwind CSS",
+            "javascript": "JavaScript"
+        }
+    },
+    "footer": {
+        "logo": "Freelancer",
+        "description": "React, Laravel va Tailwind CSS yordamida zamonaviy va responsive web ilovalar yarataman.",
+        "home": "Bosh sahifa",
+        "projects": "Loyihalar",
+        "contact": "Bog'lanish",
+        "copyright": "© 2026 Mahliyo. Barcha huquqlar himoyalangan."
+    },
+    "hero": {
+        "smallTitle": "Salom, men",
+        "name": "Mahliyo",
+        "job": "Frontend Dasturchi",
+        "description": "Men React va Tailwind CSS yordamida zamonaviy, tezkor va responsive web ilovalar yarataman.",
+        "projectsButton": "Loyihalarni Ko'rish",
+        "contactButton": "Bog'lanish"
+    },
+    "notFound": {
+        "title": "Sahifa Topilmadi",
+        "description": "Kechirasiz, siz qidirayotgan sahifa mavjud emas yoki ko‘chirilgan.",
+        "button": "Bosh Sahifaga Qaytish"
+    },
+    "contact": {
+        "smallTitle": "Bog'lanish",
+        "title": "Men Bilan Bog'laning",
+        "description": "Loyiha g'oyangiz bormi yoki birgalikda ishlamoqchimisiz? Istalgan vaqtda men bilan bog'lanishingiz mumkin.",
+        "infoTitle": "Bog'lanish Ma'lumotlari",
+        "email": "Email",
+        "phone": "Telefon",
+        "location": "Manzil",
+        "form": {
+            "name": "Ismingiz",
+            "namePlaceholder": "Ismingizni kiriting",
+            "email": "Emailingiz",
+            "emailPlaceholder": "Emailingizni kiriting",
+            "message": "Xabar",
+            "messagePlaceholder": "Xabaringizni yozing...",
+            "button": "Xabar Yuborish"
+        }
+    },
+    "projects": {
+        "smallTitle": "Mening Ishlarim",
+        "title": "Loyihalar",
+        "description": "Bu yerda zamonaviy web texnologiyalar va clean UI dizayn yordamida yaratilgan so‘nggi loyihalarimni ko‘rishingiz mumkin.",
+        "viewButton": "Loyihani Ko'rish"
+    },
+    "projectDetails": {
+        "smallTitle": "Loyiha Tafsilotlari",
+        "liveDemo": "Jonli Demo",
+        "notFoundTitle": "Loyiha Topilmadi",
+        "notFoundDescription": "Siz qidirayotgan loyiha mavjud emas.",
+        "backButton": "Loyihalarga Qaytish"
+    }
+}
